@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nguyenhaithttsapa-rgb.github.io/zhiguai-cinema-journal/sitemap.xml
